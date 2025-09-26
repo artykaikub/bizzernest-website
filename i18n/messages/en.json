@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "<highlight>Building Digital</highlight> <subHighlight>Excellence</subHighlight>",
+    "subtitle": "We build scalable, innovative software that drives growth and efficiency for businesses of all sizes.",
+    "consoleTitle": "We are Bizzernest | Software Development Company",
+    "cta": "Get Started Today",
+    "learnMore": "Learn More"
+  },
+  "services": {
+    "title": "Our <highlight>Services</highlight>",
+    "subtitle": "Comprehensive software development services to bring your ideas to life",
+    "webDev": {
+      "title": "Web Development",
+      "description": "Custom web applications built with modern technologies for optimal performance and user experience."
+    },
+    "mobileDev": {
+      "title": "Mobile Development",
+      "description": "Native and cross-platform mobile apps that engage users and drive business growth."
+    },
+    "backendDev": {
+      "title": "Backend Development",
+      "description": "Robust and scalable backend solutions to power your applications and ensure seamless performance."
+    },
+    "cloudServices": {
+      "title": "Cloud Services",
+      "description": "Scalable and secure cloud solutions to optimize your digital infrastructure."
+    },
+    "uxuiDesign": {
+      "title": "UX/UI Design",
+      "description": "User-centered designs that create engaging and intuitive digital experiences."
+    },
+    "securityAndTesting": {
+      "title": "Security & Testing",
+      "description": "Comprehensive testing and security measures to ensure your applications are reliable and secure."
+    },
+    "consulting": {
+      "title": "Tech Consulting",
+      "description": "Strategic technology guidance to help you make informed decisions and optimize your digital infrastructure."
+    }
+  },
+  "stats": {
+    "projects": "Projects Completed",
+    "clients": "Happy Clients",
+    "experience": "Years Experience",
+    "satisfaction": "Client Satisfaction"
+  },
+  "about": {
+    "header": "About Bizzernest",
+    "title": "Building the future <highlight>one project at a time</highlight>",
+    "subtitle": "Your trusted partner in digital transformation",
+    "description": "We are a team of passionate developers and designers committed to delivering exceptional software solutions. With years of experience in the industry, we understand the unique challenges businesses face and provide tailored solutions that drive success.",
+    "mission": {
+      "title": "Our Mission & Values",
+      "description": "<paragraph1>At Bizzernest, we believe technology should empower businesses to reach their full potential. Our mission is to deliver cutting-edge solutions that not only meet today's needs but anticipate tomorrow's challenges.</paragraph1> <paragraph2>We're committed to excellence, innovation, and building lasting partnerships with our clients through transparent communication and exceptional results.</paragraph2>"
+    },
+    "value": {
+      "teamFirst": {
+        "title": "Team First",
+        "description": "Collaborative approach to every project"
+      },
+      "goalOriented": {
+        "title": "Goal Oriented",
+        "description": "Focused on delivering measurable results"
+      },
+      "innovative": {
+        "title": "Innovative",
+        "description": "Always exploring new technologies and methodologies"
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "Committed to the highest quality standards"
+      }
+    },
+    "story": {
+      "title": "The Bizzernest Story",
+      "description": "<paragraph1>Founded with a vision to bridge the gap between innovative technology and practical business solutions, Bizzernest has grown from a small team of passionate developers into a trusted partner for businesses looking to thrive in the digital age.</paragraph1><paragraph2>Our journey began with a simple belief: that every business, regardless of size, deserves access to world-class technology solutions. Today, we continue to uphold this principle while pushing the boundaries of what's possible in web and mobile development.</paragraph2><paragraph3>As we look to the future, we remain committed to our core values of innovation, quality, and client success. Every project we undertake is an opportunity to create something extraordinary.</paragraph3>"
+    }
+  },
+  "contact": {
+    "title": "<focus1>Let's Build Something</focus1> <focus2>Amazing</focus2>",
+    "subtitle": "Ready to start your next project? Get in touch and let's discuss how we can help bring your ideas to life.",
+    "getInTouch": "Get in Touch",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "location": {
+      "title": "Location",
+      "address": "170/37 Soi Sukhumvit 16 (Sammitr), Khlong Toei Subdistrict, Khlong Toei District, Bangkok 10110, Thailand"
+    },
+    "form": {
+      "title": "Start Your Project",
+      "subtitle": "Fill out the form below and we'll get back to you within 24 hours.",
+      "firstname": "First Name",
+      "lastname": "Last Name",
+      "email": "Email Address",
+      "company": "Company (Optional)",
+      "detailForm": "Tell us about your project",
+      "send": "Send Message"
+    }
+  },
+  "why": {
+    "title": "Why Choose Bizzernest?",
+    "reasons": {
+      "expertTeam": "Expert team with 5+ years of experience",
+      "modernTech": "Modern technologies and best practices",
+      "agile": "Agile development methodology",
+      "support247": "24/7 support and maintenance"
+    }
+  },
+  "footer": {
+    "description": "Professional software development company specializing in custom solutions.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  }
+}
